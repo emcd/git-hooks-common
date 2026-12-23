@@ -1,0 +1,12 @@
+- id: check-fixup-push
+  name: 'Check: No Fixup Commits (Protected Branches)'
+  description: >-
+    Reject fixup!/squash!/amend! subjects in the update pre-commit
+    presents (first-presented-update semantics; see checker
+    docstring for stated limits). Early warning only; branch
+    protection remains authoritative.
+  entry: scripts/check-fixup-push.py
+  language: unsupported_script
+  stages: [pre-push]
+  pass_filenames: false
+  always_run: true
